@@ -3,7 +3,7 @@ export default function Topbar({ home = false }: { home?: boolean }) {
   return (
     <div className="topbar">
       <header className="wrap top">
-        <a className="logo" href="index.html"><span className="logo-mark" aria-hidden="true"><img src="favicon.svg?v=3" alt="" width="64" height="64" /></span><span className="logo-name">Автоматизация Бизнеса</span></a>
+        <a className="logo" href="index.html"><span className="logo-mark" aria-hidden="true"><img src="favicon.svg?v=3" alt="" width="64" height="64" /></span><span className="logo-name">Sultech Business</span></a>
         <a className="promo-bar" href="#contacts"><span aria-hidden="true">📈</span><span className="promo-text"><span className="t-full">Рассчитайте точную стоимость автоматизации вашего бизнеса</span><span className="t-short">Рассчитать стоимость<br />автоматизации</span></span><span className="promo-arrow" aria-hidden="true">→</span></a>
         <div className="top-actions">
           {home ? (

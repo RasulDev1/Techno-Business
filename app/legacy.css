@@ -1938,12 +1938,12 @@ html .ledger-body.is-belt .ledger-row { transform: translateY(var(--belt, 0px));
 .card-toggle .ct-text, .more .more-text { text-decoration: none; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
 .card-toggle:hover .ct-text, .card-toggle:focus-visible .ct-text, .more:hover .more-text { text-decoration: underline; }
 
-/* Тёмная тема: верхняя полоса и футер — глубокий фиолетовый вместо синего.
+/* Тёмная тема: верхняя полоса и футер — глубокий сине-фиолетовый (индиго), в тон тёмно-синему фону и синим акцентам.
    Локальная подмена --accent красит и белые плашки/иконки внутри в тот же оттенок. */
-html.pm-dark .topbar, html.pm-dark .site-foot { --accent: #43299c; --accent-2: #43299c; --accent-soft: #ece8fb; background: #43299c; }
-html.pm-dark .topbar .top-link { color: #43299c; }
-html.pm-dark .topbar .top-link:hover { color: #43299c; }
-html.pm-dark .m-contact { --accent: #43299c; --accent-soft: #ece8fb; }
+html.pm-dark .topbar, html.pm-dark .site-foot { --accent: #312e81; --accent-2: #312e81; --accent-soft: #e6e7fb; background: #312e81; }
+html.pm-dark .topbar .top-link { color: #312e81; }
+html.pm-dark .topbar .top-link:hover { color: #312e81; }
+html.pm-dark .m-contact { --accent: #312e81; --accent-soft: #e6e7fb; }
 
 /* Призыв к действию — не футер: белый блок, под ним прежний синий футер без текста (только логотип, телефон и соцсети) */
 .cta-band + .site-foot { margin-top: 56px; }

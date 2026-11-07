@@ -5,7 +5,7 @@ export default function SiteFooter() {
       <div className="wrap foot-in">
         <div className="foot-brand">
           {" "}
-          <a className="logo" href="index.html"><span className="logo-mark" aria-hidden="true"><img src="favicon.svg?v=3" alt="" width="64" height="64" /></span>Автоматизация Бизнеса</a>
+          <a className="logo" href="index.html"><span className="logo-mark" aria-hidden="true"><img src="favicon.svg?v=3" alt="" width="64" height="64" /></span>Sultech Business</a>
           {" "}
           <p className="foot-copy">© 2026<span className="copy-name"> · Автоматизация Бизнеса</span></p>
           <p className="foot-legal"><a href="politika-konfidencialnosti.html">Политика конфиденциальности</a></p>
